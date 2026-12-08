@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin | AGSEM Aviation Solutions</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/admin.css">
+<script>try{if(localStorage.getItem('agsem-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+</head>
+<body>
+
+<!-- Login -->
+<main class="login" id="login" hidden>
+  <form class="login-card" id="login-form" novalidate>
+    <img src="/images/logo.png" alt="AGSEM Aviation Solutions" width="159" height="58">
+    <h1>Admin dashboard</h1>
+    <p>For AGSEM staff. Log in to manage job applications, blog posts, news and job openings.</p>
+    <label for="pw">Password</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <button class="btn btn-primary" type="submit">Log in</button>
+    <p class="msg" id="login-msg" role="alert"></p>
+  </form>
+</main>
+
+<!-- Dashboard -->
+<div class="app" id="app" hidden>
+  <aside class="side">
+    <a class="side-logo" href="#applications"><img src="/images/logo.png" alt="AGSEM Aviation Solutions" width="120" height="44"><span>Admin</span></a>
+    <nav class="side-nav" aria-label="Dashboard">
+      <a href="#applications" data-nav="applications">Applications <span class="count" id="new-count" hidden></span></a>
+      <a href="#blog" data-nav="blog">Blog</a>
+      <a href="#news" data-nav="news">News and Updates</a>
+      <a href="#jobs" data-nav="jobs">Job openings</a>
+    </nav>
+    <div class="side-foot">
+      <a href="/" target="_blank" rel="noopener" class="hide-sm">View website</a>
+      <button type="button" class="linkbtn" id="logout">Log out</button>
+    </div>
+  </aside>
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+
+<button type="button" class="theme-btn" aria-pressed="false" aria-label="Switch to light mode"><svg class="ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="/admin/admin.js"></script>
+</body></html>

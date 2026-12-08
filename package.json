@@ -1,0 +1,11 @@
+{
+  "name": "agsemaviationsolutions",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev --port 8790",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  }
+}

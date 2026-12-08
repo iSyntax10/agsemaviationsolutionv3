@@ -1,0 +1,25 @@
+{
+  // Cloudflare settings: serves the website in ./site, plus small APIs in worker/index.js
+  // (visitor counter, careers form with CV upload, admin dashboard for staff, blog and news pages).
+  "name": "agsemaviationsolutionv3",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/admin", "/admin/*", "/media/*", "/blog*", "/news*", "/tpl-*", "/", "/index.html", "/sitemap.xml"]
+  },
+  // Storage for the visitor count and careers applications (with CVs).
+  // No id needed: Cloudflare creates it on the first deploy.
+  "kv_namespaces": [{ "binding": "DATA" }],
+  "vars": {
+    // Where careers applications are emailed (comma-separate for more than one).
+    "HR_EMAIL": "blp@agsem.net",
+    // Sender address. The domain must be verified in Resend before emails go out.
+    "MAIL_FROM": "AGSEM Website <careers@agsem.net>"
+  }
+  // Secrets (set in Cloudflare, never in this file):
+  //   RESEND_API_KEY  turns on emailing applications with the CV attached
+  //   ADMIN_KEY       password for the admin dashboard at /admin
+}

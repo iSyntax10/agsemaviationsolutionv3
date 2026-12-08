@@ -1,0 +1,175 @@
+{
+  "_how_to_edit": "One entry per unit. To add a unit, copy an entry and change it. To remove a unit, delete its entry. 'deployed' must match a station id in stations.json. 'category' must be one of the categories listed below. Photos go in the photos folder.",
+  "categories": [
+    "Tow tractors",
+    "Pushback",
+    "Air start",
+    "Ground power",
+    "Lifts"
+  ],
+  "units": [
+    {
+      "name": "Toyota TD25 tow tractor",
+      "type": "Tow tractor",
+      "category": "Tow tractors",
+      "deployed": "manila",
+      "specs": [
+        [
+          "Engine",
+          "Toyota 1DZ 2.5 L diesel"
+        ],
+        [
+          "Transmission",
+          "3-speed automatic"
+        ],
+        [
+          "Max drawbar pull",
+          "About 2,500 kg (5,500 lb)"
+        ],
+        [
+          "Top speed",
+          "About 25 km/h (16 mph)"
+        ]
+      ],
+      "photos": [
+        "photos/equipment-toyota-td25-tow-tractor.webp",
+        "photos/equipment-toyota-td25-tow-tractor-2.webp",
+        "photos/equipment-toyota-td25-tow-tractor-3.webp"
+      ]
+    },
+    {
+      "name": "Toyota TDT80 aircraft towing tractor",
+      "type": "Aircraft towing tractor",
+      "category": "Tow tractors",
+      "deployed": "manila",
+      "specs": [
+        [
+          "Type",
+          "Aircraft towing and pushback tractor (towbar)"
+        ],
+        [
+          "Drawbar pull",
+          "8 t (about 78 kN)"
+        ],
+        [
+          "Introduced",
+          "1985, Toyota Japan"
+        ]
+      ],
+      "photos": [
+        "photos/equipment-toyota-tdt-z80-tow-tractor.webp",
+        "photos/equipment-toyota-tdt-z80-tow-tractor-2.webp",
+        "photos/equipment-toyota-tdt-z80-tow-tractor-3.webp",
+        "photos/equipment-toyota-tdt-z80-tow-tractor-4.webp"
+      ]
+    },
+    {
+      "name": "Harlan GHT-KJ40 pushback tractor",
+      "type": "Pushback tractor",
+      "category": "Pushback",
+      "deployed": "manila",
+      "specs": [
+        [
+          "Drawbar pull class",
+          "4,000 lb (17.8 kN)"
+        ],
+        [
+          "Towing capacity",
+          "About 18,000 kg (40,000 lb)"
+        ],
+        [
+          "Use",
+          "Baggage and cargo towing, pushback of small aircraft"
+        ]
+      ],
+      "photos": [
+        "photos/equipment-harlan-ght-kj40-pushback-tractor.webp",
+        "photos/equipment-harlan-ght-kj40-pushback-tractor-2.webp",
+        "photos/equipment-harlan-ght-kj40-pushback-tractor-3.webp",
+        "photos/equipment-harlan-ght-kj40-pushback-tractor-4.webp"
+      ]
+    },
+    {
+      "name": "Stewart & Stevenson ASU 250 air start unit",
+      "type": "Air start unit",
+      "category": "Air start",
+      "deployed": "manila",
+      "specs": [
+        [
+          "Airflow",
+          "250 lb/min (113 kg/min) at 42 psig"
+        ],
+        [
+          "Engine",
+          "Detroit Diesel 8V92"
+        ],
+        [
+          "Compressor",
+          "Atlas Copco ZA4"
+        ],
+        [
+          "Use",
+          "Engine starts, including wide-body aircraft"
+        ]
+      ],
+      "photos": [
+        "photos/equipment-stewart-and-stevenson-asu-250-air-start-unit.webp",
+        "photos/equipment-stewart-and-stevenson-asu-250-air-start-unit-2.webp",
+        "photos/equipment-stewart-and-stevenson-asu-250-air-start-unit-3.webp",
+        "photos/equipment-stewart-and-stevenson-asu-250-air-start-unit-4.webp"
+      ]
+    },
+    {
+      "name": "Houchin 90 kVA +28V ground power unit",
+      "type": "Ground power unit",
+      "category": "Ground power",
+      "deployed": "manila",
+      "specs": [
+        [
+          "AC output",
+          "90 kVA, 115/200 V, 400 Hz"
+        ],
+        [
+          "DC output",
+          "+28 V DC"
+        ],
+        [
+          "Use",
+          "Ground power for parked aircraft"
+        ]
+      ],
+      "photos": [
+        "photos/equipment-houchin-90-kva-28v-ground-power-unit.webp",
+        "photos/equipment-houchin-90-kva-28v-ground-power-unit-2.webp",
+        "photos/equipment-houchin-90-kva-28v-ground-power-unit-3.webp",
+        "photos/equipment-houchin-90-kva-28v-ground-power-unit-4.webp"
+      ]
+    },
+    {
+      "name": "Isuzu Elf Aichi manlift",
+      "type": "Manlift",
+      "category": "Lifts",
+      "deployed": "manila",
+      "specs": [
+        [
+          "Type",
+          "Truck-mounted aerial work platform"
+        ],
+        [
+          "Platform",
+          "Aichi SkyMaster"
+        ],
+        [
+          "Chassis",
+          "Isuzu Elf"
+        ]
+      ],
+      "photos": [
+        "photos/equipment-isuzu-elf-aichi-manlift.webp",
+        "photos/equipment-isuzu-elf-aichi-manlift-2.webp",
+        "photos/equipment-isuzu-elf-aichi-manlift-3.webp"
+      ]
+    }
+  ],
+  "_specs_note": "Specs are typical published figures for each model, researched Dec 2026. Confirm against each unit's data plate. TDT80: Toyota aircraft towing tractor with 8 t drawbar pull, introduced 1985 (source: J-GLOBAL article 'Toyota TDT80 type towing tractor for aircraft', 1985)."
+}

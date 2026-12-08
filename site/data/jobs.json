@@ -1,0 +1,29 @@
+{
+  "_how_to_edit": "One entry per open position. Delete an entry when the position is filled. Entries with \"draft\": true only show on the local preview, never on the live site.",
+  "jobs": [
+    {
+      "title": "Ramp agent",
+      "station": "tablas",
+      "type": "Full time",
+      "summary": "Handle baggage, marshal aircraft and support turnarounds for our airline clients.",
+      "requirements": [
+        "At least high school graduate",
+        "Willing to work shifts, weekends and holidays",
+        "Ramp experience is an advantage"
+      ],
+      "draft": true
+    },
+    {
+      "title": "GSE mechanic",
+      "station": "manila",
+      "type": "Full time",
+      "summary": "Service and repair tow tractors, ground power units, air start units and other ground support equipment in our workshop.",
+      "requirements": [
+        "Automotive or diesel mechanic background",
+        "TESDA certificate is an advantage",
+        "Can read basic electrical diagrams"
+      ],
+      "draft": true
+    }
+  ]
+}

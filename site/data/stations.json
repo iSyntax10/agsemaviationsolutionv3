@@ -1,0 +1,48 @@
+{
+  "_how_to_edit": "One entry per station. The 'id' is used by fleet.json ('deployed'). Keep ids short and lowercase.",
+  "stations": [
+    {
+      "id": "manila",
+      "name": "Manila",
+      "airport": "Ninoy Aquino International Airport",
+      "code": "MNL",
+      "place": "A. Soriano Aviation Hangar, Andrews Avenue, Pasay City",
+      "role": "Head office, GSE workshop and equipment yard",
+      "services": [
+        "GSE sales and rentals",
+        "GSE maintenance and repair",
+        "On-site GSE service",
+        "Aircraft and GSE parts"
+      ],
+      "photo": "photos/news-agsem-fleet.webp"
+    },
+    {
+      "id": "tablas",
+      "name": "Tablas",
+      "airport": "Tablas Airport",
+      "code": "TBH",
+      "place": "San Agustin, Romblon",
+      "role": "Ground handling for AirSWIFT",
+      "services": [
+        "Passenger and baggage handling",
+        "Ramp handling",
+        "Marshalling and aircraft parking"
+      ],
+      "photo": "photos/news-tablas-airport.webp"
+    },
+    {
+      "id": "busuanga",
+      "name": "Busuanga",
+      "airport": "Francisco B. Reyes Airport",
+      "code": "USU",
+      "place": "Coron, Palawan",
+      "role": "Ground handling for AirSWIFT",
+      "services": [
+        "Passenger and baggage handling",
+        "Ramp handling",
+        "Marshalling and aircraft parking"
+      ],
+      "photo": "photos/news-busuanga-airport.webp"
+    }
+  ]
+}
