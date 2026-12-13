@@ -240,3 +240,13 @@ document.addEventListener('click',function(e){
 
 /* ---------- optional Cloudflare Web Analytics (cookie-free), only when a token is set in config.js ---------- */
 (function(){var t=C.cfAnalyticsToken;if(!t)return;var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon',JSON.stringify({token:t}));document.head.appendChild(s)})();
+
+/* ---------- chat button (Viber, WhatsApp, 24/7 operations) ---------- */
+(function(){
+  var box=document.querySelector('[data-chat]'); if(!box) return;
+  var btn=box.querySelector('.chat-btn'), pop=box.querySelector('.chat-pop');
+  function set(open){ pop.hidden=!open; btn.setAttribute('aria-expanded',String(open)); box.classList.toggle('open',open); }
+  btn.addEventListener('click',function(e){ e.stopPropagation(); set(pop.hidden); });
+  document.addEventListener('click',function(e){ if(!pop.hidden && !box.contains(e.target)) set(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !pop.hidden){ set(false); btn.focus(); } });
+})();
